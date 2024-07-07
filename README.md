@@ -6,17 +6,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 <!---LeetCode Topics End-->
