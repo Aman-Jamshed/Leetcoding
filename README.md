@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Binary Search Tree
 |  |
@@ -22,5 +24,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
+## Linked List
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 <!---LeetCode Topics End-->
