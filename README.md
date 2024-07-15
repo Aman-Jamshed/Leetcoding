@@ -59,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0144-binary-tree-preorder-traversal) |
+## Database
+|  |
+| ------- |
+| [1415-students-and-examinations](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1415-students-and-examinations) |
 <!---LeetCode Topics End-->
