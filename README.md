@@ -63,4 +63,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1415-students-and-examinations](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1415-students-and-examinations) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
