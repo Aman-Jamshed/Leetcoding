@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
 |  |
@@ -71,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
 <!---LeetCode Topics End-->
