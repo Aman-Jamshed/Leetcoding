@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
+| [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
+| [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 ## Math
 |  |
 | ------- |
