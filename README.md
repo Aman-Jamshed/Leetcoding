@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
 ## String
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
