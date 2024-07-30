@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
+| [2546-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2546-number-of-subarrays-with-gcd-equal-to-k) |
 ## Math
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
+| [2546-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2546-number-of-subarrays-with-gcd-equal-to-k) |
 ## Greedy
 |  |
 | ------- |
@@ -131,4 +133,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
+| [2546-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2546-number-of-subarrays-with-gcd-equal-to-k) |
 <!---LeetCode Topics End-->
