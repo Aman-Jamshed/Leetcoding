@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
