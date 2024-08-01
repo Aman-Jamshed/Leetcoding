@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select p.project_id, ROUND(SUM(experience_years)/count( p.project_id), 2) as  average_years from Project as p left join employee as e  on p.employee_id = e.employee_id GROUP BY P.PROJECT_ID;
