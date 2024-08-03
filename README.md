@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0176-second-highest-salary) |
 | [0620-not-boring-movies](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0620-not-boring-movies) |
 | [1161-project-employees-i](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1161-project-employees-i) |
 | [1390-average-selling-price](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1390-average-selling-price) |
