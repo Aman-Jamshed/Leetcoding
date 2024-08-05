@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2271-rearrange-array-elements-by-sign) |
@@ -177,4 +178,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2271-rearrange-array-elements-by-sign) |
+## Sliding Window
+|  |
+| ------- |
+| [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
+## Prefix Sum
+|  |
+| ------- |
+| [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
