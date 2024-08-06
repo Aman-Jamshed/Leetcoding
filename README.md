@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
 | [0812-rotate-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0812-rotate-string) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
 ## Bit Manipulation
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 ## Number Theory
 |  |
