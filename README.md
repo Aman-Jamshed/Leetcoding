@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0345-reverse-vowels-of-a-string) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2271-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0345-reverse-vowels-of-a-string) |
 | [0812-rotate-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0812-rotate-string) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 ## Array
