@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0204-count-primes) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Sliding Window
 |  |
@@ -214,4 +216,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0812-rotate-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0812-rotate-string) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
