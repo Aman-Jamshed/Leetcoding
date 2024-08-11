@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0485-max-consecutive-ones) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 ## Number Theory
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
 ## Enumeration
 |  |
