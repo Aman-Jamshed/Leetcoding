@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0204-count-primes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0485-max-consecutive-ones) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 ## Queue
 |  |
 | ------- |
