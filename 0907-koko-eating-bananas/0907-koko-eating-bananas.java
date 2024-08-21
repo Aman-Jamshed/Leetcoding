@@ -3,7 +3,6 @@ class Solution {
 
         int low = 1;
         int high = findMax(piles);
-        int ans = Integer.MAX_VALUE;
 
         while( low <= high){
             int mid = low + (high-low)/2;
@@ -11,14 +10,13 @@ class Solution {
             int totalhrs = totalHr(piles, mid);
 
             if(totalhrs <= h){
-                ans = mid;
                 high = mid - 1;
             } else {
                 low = mid+1;
             }
         }
 
-        return ans;
+        return low;
     }
 
     int findMax(int[] arr){
