@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0099-recover-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0162-find-peak-element](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0162-find-peak-element) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0162-find-peak-element](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
