@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
+| [0907-koko-eating-bananas](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
+| [0907-koko-eating-bananas](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0907-koko-eating-bananas) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
 | [1046-max-consecutive-ones-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
