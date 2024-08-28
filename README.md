@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0451-sort-characters-by-frequency) |
 | [0556-next-greater-element-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0556-next-greater-element-iii) |
 | [0812-rotate-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0812-rotate-string) |
+| [1960-check-if-the-sentence-is-pangram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1960-check-if-the-sentence-is-pangram) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0451-sort-characters-by-frequency) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
+| [1960-check-if-the-sentence-is-pangram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1960-check-if-the-sentence-is-pangram) |
 ## Bit Manipulation
 |  |
 | ------- |
