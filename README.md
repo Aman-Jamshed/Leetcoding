@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0021-merge-two-sorted-lists) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0237-delete-node-in-a-linked-list) |
 ## Breadth-First Search
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0231-power-of-two) |
 ## Backtracking
