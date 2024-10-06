@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0144-binary-tree-preorder-traversal) |
+| [1128-remove-all-adjacent-duplicates-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Database
 |  |
 | ------- |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0451-sort-characters-by-frequency) |
 | [0556-next-greater-element-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0556-next-greater-element-iii) |
 | [0812-rotate-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0812-rotate-string) |
+| [1128-remove-all-adjacent-duplicates-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1960-check-if-the-sentence-is-pangram) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 ## Array
