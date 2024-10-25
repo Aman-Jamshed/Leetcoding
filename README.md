@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0144-binary-tree-preorder-traversal) |
+| [0155-min-stack](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0155-min-stack) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Database
 |  |
@@ -295,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0078-subsets) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
