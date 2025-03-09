@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0412-fizz-buzz) |
 | [0556-next-greater-element-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0556-next-greater-element-iii) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
+| [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 | [2032-largest-odd-number-in-string](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2546-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2546-number-of-subarrays-with-gcd-equal-to-k) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 ## Simulation
 |  |
 | ------- |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0231-power-of-two) |
+| [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -300,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0155-min-stack) |
+## Memoization
+|  |
+| ------- |
+| [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 <!---LeetCode Topics End-->
