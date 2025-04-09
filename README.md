@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
 ## Stack
 |  |
 | ------- |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
 | [0412-fizz-buzz](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0412-fizz-buzz) |
 | [0556-next-greater-element-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0556-next-greater-element-iii) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
 | [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 ## Simulation
 |  |
