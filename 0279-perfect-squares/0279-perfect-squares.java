@@ -1,5 +1,5 @@
 class Solution {
-    // recursive approach
+    // dp approach
     public int numSquares(int n) {
         int[] dp  = new int[n+1];
         Arrays.fill(dp, -1);
