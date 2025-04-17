@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 ## Queue
