@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0540-single-element-in-a-sorted-array) |
+| [0741-cherry-pickup](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0741-cherry-pickup) |
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
 | [0907-koko-eating-bananas](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0907-koko-eating-bananas) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
+| [0741-cherry-pickup](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0741-cherry-pickup) |
 | [1013-fibonacci-number](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1013-fibonacci-number) |
 ## Simulation
 |  |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
+| [0741-cherry-pickup](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0741-cherry-pickup) |
 ## Queue
 |  |
 | ------- |
