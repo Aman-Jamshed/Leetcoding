@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
+| [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
 ## Stack
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-binary-search](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0792-binary-search) |
 | [0907-koko-eating-bananas](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0907-koko-eating-bananas) |
 | [0950-x-of-a-kind-in-a-deck-of-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0950-x-of-a-kind-in-a-deck-of-cards) |
+| [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
 | [1046-max-consecutive-ones-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0741-cherry-pickup](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0741-cherry-pickup) |
+| [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
 ## Queue
 |  |
 | ------- |
