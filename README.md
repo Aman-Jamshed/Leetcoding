@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0279-perfect-squares](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0279-perfect-squares) |
 | [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Stack
 |  |
 | ------- |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
 | [1046-max-consecutive-ones-iii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Aman-Jamshed/Leetcoding/tree/master/2106-find-greatest-common-divisor-of-array) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0741-cherry-pickup](https://github.com/Aman-Jamshed/Leetcoding/tree/master/0741-cherry-pickup) |
 | [1036-rotting-oranges](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1036-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Aman-Jamshed/Leetcoding/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Queue
 |  |
 | ------- |
